@@ -1,5 +1,44 @@
 [
   {
+    "id": "408b08196485d684",
+    "title": "الْأَشْهُرُ الثَّلَاثَةُ الْمُبَارَكَةُ",
+    "date": "2026-12-04",
+    "year": 2026,
+    "language": "ar",
+    "filename": "hutbe-408b08.pdf",
+    "source_pdf_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/الْأَشْهُرُ الثَّلَاثَةُ الْمُبَارَكَةُ.pdf",
+    "pdf_url": "https://TalhaY61.github.io/open-hutbe-api/pdfs/ar/2026/hutbe-408b08.pdf",
+    "source_doc_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/الْأَشْهُرُ الثَّلَاثَةُ الْمُبَارَكَةُ.doc",
+    "doc_filename": "hutbe-408b08.doc",
+    "doc_url": "https://TalhaY61.github.io/open-hutbe-api/docs/ar/2026/hutbe-408b08.doc"
+  },
+  {
+    "id": "1041d9081cad8442",
+    "title": "The Three Sacred Months",
+    "date": "2026-12-04",
+    "year": 2026,
+    "language": "en",
+    "filename": "the-three-sacred-months.pdf",
+    "source_pdf_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/The%20Three%20Sacred%20Months.pdf",
+    "pdf_url": "https://TalhaY61.github.io/open-hutbe-api/pdfs/en/2026/the-three-sacred-months.pdf",
+    "source_doc_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/The%20Three%20Sacred%20Months.doc",
+    "doc_filename": "the-three-sacred-months.doc",
+    "doc_url": "https://TalhaY61.github.io/open-hutbe-api/docs/en/2026/the-three-sacred-months.doc"
+  },
+  {
+    "id": "cff83eb76675bd50",
+    "title": "Üç Aylar",
+    "date": "2026-12-04",
+    "year": 2026,
+    "language": "tr",
+    "filename": "uc-aylar.pdf",
+    "source_pdf_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/U%CC%88c%CC%A7%20Aylar.pdf",
+    "pdf_url": "https://TalhaY61.github.io/open-hutbe-api/pdfs/tr/2026/uc-aylar.pdf",
+    "source_doc_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/U%CC%88c%CC%A7%20Aylar.doc",
+    "doc_filename": "uc-aylar.doc",
+    "doc_url": "https://TalhaY61.github.io/open-hutbe-api/docs/tr/2026/uc-aylar.doc"
+  },
+  {
     "id": "781bdb1669689d3c",
     "title": "الْيَتَامَى",
     "date": "2026-11-27",
