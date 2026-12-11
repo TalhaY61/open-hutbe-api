@@ -1,5 +1,44 @@
 [
   {
+    "id": "7cc82c55c8fef9bc",
+    "title": "فِي صَبَاحِ لَيْلَةِ الرَّغَائِبِ",
+    "date": "2026-12-11",
+    "year": 2026,
+    "language": "ar",
+    "filename": "hutbe-7cc82c.pdf",
+    "source_pdf_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/فِي صَبَاحِ لَيْلَةِ الرَّغَائِبِ.pdf",
+    "pdf_url": "https://TalhaY61.github.io/open-hutbe-api/pdfs/ar/2026/hutbe-7cc82c.pdf",
+    "source_doc_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/فِي صَبَاحِ لَيْلَةِ الرَّغَائِبِ.doc",
+    "doc_filename": "hutbe-7cc82c.doc",
+    "doc_url": "https://TalhaY61.github.io/open-hutbe-api/docs/ar/2026/hutbe-7cc82c.doc"
+  },
+  {
+    "id": "aa56413396938216",
+    "title": "At the Dawn of Aspiration",
+    "date": "2026-12-11",
+    "year": 2026,
+    "language": "en",
+    "filename": "at-the-dawn-of-aspiration.pdf",
+    "source_pdf_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/At%20the%20Dawn%20of%20Aspiration.pdf",
+    "pdf_url": "https://TalhaY61.github.io/open-hutbe-api/pdfs/en/2026/at-the-dawn-of-aspiration.pdf",
+    "source_doc_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/At%20the%20Dawn%20of%20Aspiration.doc",
+    "doc_filename": "at-the-dawn-of-aspiration.doc",
+    "doc_url": "https://TalhaY61.github.io/open-hutbe-api/docs/en/2026/at-the-dawn-of-aspiration.doc"
+  },
+  {
+    "id": "2856ecb0852ca747",
+    "title": "Rağbetin Sabahında",
+    "date": "2026-12-11",
+    "year": 2026,
+    "language": "tr",
+    "filename": "ragbetin-sabahinda.pdf",
+    "source_pdf_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/Ra%C4%9Fbetin%20Sabah%C4%B1nda.pdf",
+    "pdf_url": "https://TalhaY61.github.io/open-hutbe-api/pdfs/tr/2026/ragbetin-sabahinda.pdf",
+    "source_doc_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/Ra%C4%9Fbetin%20Sabah%C4%B1nda.doc",
+    "doc_filename": "ragbetin-sabahinda.doc",
+    "doc_url": "https://TalhaY61.github.io/open-hutbe-api/docs/tr/2026/ragbetin-sabahinda.doc"
+  },
+  {
     "id": "408b08196485d684",
     "title": "الْأَشْهُرُ الثَّلَاثَةُ الْمُبَارَكَةُ",
     "date": "2026-12-04",
