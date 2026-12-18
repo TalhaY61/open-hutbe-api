@@ -1,5 +1,44 @@
 [
   {
+    "id": "285db8a9f482d00f",
+    "title": "مَسْؤُولِيَّةُ الْكَلِمَةِ",
+    "date": "2026-12-18",
+    "year": 2026,
+    "language": "ar",
+    "filename": "hutbe-285db8.pdf",
+    "source_pdf_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/مَسْؤُولِيَّةُ الْكَلِمَةِ.pdf",
+    "pdf_url": "https://TalhaY61.github.io/open-hutbe-api/pdfs/ar/2026/hutbe-285db8.pdf",
+    "source_doc_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/مَسْؤُولِيَّةُ الْكَلِمَةِ.doc",
+    "doc_filename": "hutbe-285db8.doc",
+    "doc_url": "https://TalhaY61.github.io/open-hutbe-api/docs/ar/2026/hutbe-285db8.doc"
+  },
+  {
+    "id": "ef18a7b4f0933d99",
+    "title": "The Responsibility of Words",
+    "date": "2026-12-18",
+    "year": 2026,
+    "language": "en",
+    "filename": "the-responsibility-of-words.pdf",
+    "source_pdf_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/The%20Responsibility%20of%20Words.pdf",
+    "pdf_url": "https://TalhaY61.github.io/open-hutbe-api/pdfs/en/2026/the-responsibility-of-words.pdf",
+    "source_doc_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/The%20Responsibility%20of%20Words.doc",
+    "doc_filename": "the-responsibility-of-words.doc",
+    "doc_url": "https://TalhaY61.github.io/open-hutbe-api/docs/en/2026/the-responsibility-of-words.doc"
+  },
+  {
+    "id": "898d2f89db3f90c0",
+    "title": "Söz Sorumluluğu",
+    "date": "2026-12-18",
+    "year": 2026,
+    "language": "tr",
+    "filename": "soz-sorumlulugu.pdf",
+    "source_pdf_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/S%C3%B6z%20Sorumlulu%C4%9Fu.pdf",
+    "pdf_url": "https://TalhaY61.github.io/open-hutbe-api/pdfs/tr/2026/soz-sorumlulugu.pdf",
+    "source_doc_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/S%C3%B6z%20Sorumlulu%C4%9Fu.doc",
+    "doc_filename": "soz-sorumlulugu.doc",
+    "doc_url": "https://TalhaY61.github.io/open-hutbe-api/docs/tr/2026/soz-sorumlulugu.doc"
+  },
+  {
     "id": "7cc82c55c8fef9bc",
     "title": "فِي صَبَاحِ لَيْلَةِ الرَّغَائِبِ",
     "date": "2026-12-11",
