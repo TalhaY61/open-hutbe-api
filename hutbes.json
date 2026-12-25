@@ -1,5 +1,31 @@
 [
   {
+    "id": "ad9e2afbd1645382",
+    "title": "Self-Accountability",
+    "date": "2026-12-25",
+    "year": 2026,
+    "language": "en",
+    "filename": "self-accountability.pdf",
+    "source_pdf_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/Self-Accountability-.pdf",
+    "pdf_url": "https://TalhaY61.github.io/open-hutbe-api/pdfs/en/2026/self-accountability.pdf",
+    "source_doc_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/Self-Accountability-.doc",
+    "doc_filename": "self-accountability.doc",
+    "doc_url": "https://TalhaY61.github.io/open-hutbe-api/docs/en/2026/self-accountability.doc"
+  },
+  {
+    "id": "5463213e5928a43e",
+    "title": "Muhasebe",
+    "date": "2026-12-25",
+    "year": 2026,
+    "language": "tr",
+    "filename": "muhasebe.pdf",
+    "source_pdf_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/Muhasebe.pdf",
+    "pdf_url": "https://TalhaY61.github.io/open-hutbe-api/pdfs/tr/2026/muhasebe.pdf",
+    "source_doc_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/Muhasebe.doc",
+    "doc_filename": "muhasebe.doc",
+    "doc_url": "https://TalhaY61.github.io/open-hutbe-api/docs/tr/2026/muhasebe.doc"
+  },
+  {
     "id": "285db8a9f482d00f",
     "title": "مَسْؤُولِيَّةُ الْكَلِمَةِ",
     "date": "2026-12-18",
