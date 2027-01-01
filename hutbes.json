@@ -1,5 +1,18 @@
 [
   {
+    "id": "577ecfd045958de8",
+    "title": "نِعْمَةُ الْإِسْلَامِ",
+    "date": "2027-01-01",
+    "year": 2027,
+    "language": "ar",
+    "filename": "hutbe.pdf",
+    "source_pdf_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/نِعْمَةُ الْإِسْلَامِ.pdf",
+    "pdf_url": "https://TalhaY61.github.io/open-hutbe-api/pdfs/ar/2027/hutbe.pdf",
+    "source_doc_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/نِعْمَةُ الْإِسْلَامِ.doc",
+    "doc_filename": "hutbe.doc",
+    "doc_url": "https://TalhaY61.github.io/open-hutbe-api/docs/ar/2027/hutbe.doc"
+  },
+  {
     "id": "6e74ac47830474fe",
     "title": "The Blessing of Islam",
     "date": "2027-01-01",
