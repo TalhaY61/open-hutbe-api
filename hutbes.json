@@ -1,5 +1,31 @@
 [
   {
+    "id": "6e74ac47830474fe",
+    "title": "The Blessing of Islam",
+    "date": "2027-01-01",
+    "year": 2027,
+    "language": "en",
+    "filename": "the-blessing-of-islam.pdf",
+    "source_pdf_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/The%20Blessing%20of%20Islam.pdf",
+    "pdf_url": "https://TalhaY61.github.io/open-hutbe-api/pdfs/en/2027/the-blessing-of-islam.pdf",
+    "source_doc_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/The%20Blessing%20of%20Islam.doc",
+    "doc_filename": "the-blessing-of-islam.doc",
+    "doc_url": "https://TalhaY61.github.io/open-hutbe-api/docs/en/2027/the-blessing-of-islam.doc"
+  },
+  {
+    "id": "099f4ae532473c84",
+    "title": "İslam Nimeti",
+    "date": "2027-01-01",
+    "year": 2027,
+    "language": "tr",
+    "filename": "islam-nimeti.pdf",
+    "source_pdf_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/%C4%B0slam%20Nimeti.pdf",
+    "pdf_url": "https://TalhaY61.github.io/open-hutbe-api/pdfs/tr/2027/islam-nimeti.pdf",
+    "source_doc_url": "https://dinhizmetleri.diyanet.gov.tr/Documents/%C4%B0slam%20Nimeti.doc",
+    "doc_filename": "islam-nimeti.doc",
+    "doc_url": "https://TalhaY61.github.io/open-hutbe-api/docs/tr/2027/islam-nimeti.doc"
+  },
+  {
     "id": "1b8dd36acf9af1ee",
     "title": "مُحَاسَبَةُ النَّفْسِ ",
     "date": "2026-12-25",
